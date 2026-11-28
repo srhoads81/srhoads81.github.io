@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cybersecurity Portfolio | srhoads81</title>
+<meta name="description" content="Cybersecurity projects covering Windows authentication, PowerShell detection, and SOC triage.">
+<style>
+:root{color-scheme:dark;--bg:#101719;--panel:#192425;--ink:#f4f5ec;--muted:#bdcbc7;--accent:#aee9c6;--line:#3b504d}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:1rem/1.65 system-ui,sans-serif}
+.wrap{width:min(1080px,calc(100% - 40px));margin:auto}.bar{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:18px 0;flex-wrap:wrap}header{border-bottom:1px solid var(--line)}footer{border-top:1px solid var(--line);margin-top:60px;color:var(--muted)}
+nav,.links{display:flex;gap:20px;flex-wrap:wrap}a{color:var(--accent);text-underline-offset:4px}a:focus-visible{outline:2px solid var(--accent);outline-offset:5px}.brand{color:var(--ink);font-weight:700}
+.hero{padding:clamp(54px,9vw,105px) 0 56px}h1{font-size:clamp(2.8rem,8vw,6.5rem);letter-spacing:-.075em;line-height:1;margin:0}h2{font-size:2rem;letter-spacing:-.04em;margin:0 0 16px}h3{font-size:1.55rem;line-height:1.2;margin:0}p,figcaption{color:var(--muted)}.hero p{font-size:1.2rem;max-width:55ch}
+article{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:28px;border:1px solid var(--line);background:var(--panel);padding:clamp(18px,4vw,32px);border-radius:16px}figure{margin:0;min-width:0}img{display:block;width:100%;border-radius:8px;border:1px solid var(--line)}figcaption{font-size:.9rem;margin-top:8px}@media(max-width:700px){article{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header><div class="wrap bar"><span class="brand">srhoads81</span><nav aria-label="Main navigation"><a href="#projects">Projects</a><a href="https://github.com/srhoads81">GitHub</a></nav></div></header>
+<main class="wrap">
+<section class="hero"><h1>Cybersecurity<br>portfolio</h1><p>Hands-on labs in Windows security, PowerShell detection, and SOC alert triage.</p></section>
+<section id="projects"><h2>Featured project</h2><article><div><h3>Windows Authentication Detection Lab</h3><p>A PowerShell detector that correlates failed Windows logons with a subsequent success. On synthetic data, it produced one alert at a five-failure threshold and zero at six.</p><div class="links"><a href="https://github.com/srhoads81/windows-auth-detection-lab">Explore the lab</a><a href="https://github.com/srhoads81/windows-auth-detection-lab#soc-triage-note">Read the triage note</a></div></div><figure><a href="https://github.com/srhoads81/windows-auth-detection-lab#test-results"><img src="https://raw.githubusercontent.com/srhoads81/windows-auth-detection-lab/main/screenshots/windows-auth-alert-sanitized.png" alt="PowerShell alert showing five failed logons followed by a successful logon"></a><figcaption>PowerShell alert from the synthetic test. Open the screenshot to see both test results.</figcaption></figure></article></section>
+</main>
+<footer><div class="wrap bar"><span>Cybersecurity portfolio</span><a href="https://github.com/srhoads81">GitHub profile</a></div></footer>
+</body>
+</html>
